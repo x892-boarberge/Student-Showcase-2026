@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyago — Explore the World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Voyago</h1>
+      <p class="tagline">Explore the world — deals, stays, and hidden gems, all in one place.</p>
+    </header>
+
+    <main>
+      <h2>🌍 Pick a continent to start</h2>
+      <div class="continents" id="continents">
+        <button data-continent="africa" class="continent-btn">Africa</button>
+        <button data-continent="europe" class="continent-btn">Europe</button>
+        <button data-continent="asia" class="continent-btn">Asia</button>
+        <button data-continent="north-america" class="continent-btn">North America</button>
+        <button data-continent="south-america" class="continent-btn">South America</button>
+        <button data-continent="oceania" class="continent-btn">Oceania</button>
+      </div>
+
+      <div id="countries" class="panel"></div>
+      <div id="cities" class="panel"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
