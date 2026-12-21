@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  min-height: 100vh;
+  color: #f0f4f0;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.55), rgba(0,0,0,0.2));
+}
+
+h1 {
+  font-size: 72px;
+  font-weight: 700;
+  color: #A8D5A2;
+  text-shadow: 0 3px 12px rgba(0,0,0,0.6);
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.tagline {
+  font-size: 20px;
+  color: #e8f4e8;
+  max-width: 650px;
+  margin: 0 auto;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.6);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+h2 {
+  color: #A8D5A2;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 26px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.continents {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.continent-btn {
+  padding: 16px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: rgba(168, 213, 162, 0.9);
+  color: #143214;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.continent-btn:hover {
+  transform: translateY(-3px);
+  background-color: #A8D5A2;
+  box-shadow: 0 6px 22px rgba(168, 213, 162, 0.7);
+}
+
+.panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.country-btn {
+  padding: 12px 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #143214;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.country-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 4px 16px rgba(255,255,255,0.6);
+}
+
+.city-card {
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 15px 20px;
+  border-radius: 12px;
+  border-left: 4px solid #A8D5A2;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.city-card h3 {
+  color: #A8D5A2;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.city-card p {
+  color: #e8f4e8;
+  font-size: 14px;
+  line-height: 1.5;
+}
