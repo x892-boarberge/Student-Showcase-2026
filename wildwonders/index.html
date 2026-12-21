@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WildWonders — Fun Animal Facts</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <h1>🦁 WildWonders</h1>
+      <p class="tagline">Discover the wild — diets, defences, weights, and wild facts!</p>
+      <button id="randomBtn" class="random-btn">🎲 Random Animal</button>
+    </header>
+
+    <main>
+      <h2>🌍 Pick a habitat to explore</h2>
+      <div class="habitats" id="habitats">
+        <button data-habitat="ocean" class="habitat-btn">🌊 Ocean</button>
+        <button data-habitat="forest" class="habitat-btn">🌲 Forest</button>
+        <button data-habitat="desert" class="habitat-btn">🏜️ Desert</button>
+        <button data-habitat="arctic" class="habitat-btn">❄️ Arctic</button>
+        <button data-habitat="savanna" class="habitat-btn">🦒 Savanna</button>
+      </div>
+
+      <div class="animals" id="animals"></div>
+
+      <div class="fact-box" id="factBox">
+        <p>👆 Pick a habitat above, then tap an animal to reveal its wild facts!</p>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
